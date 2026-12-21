@@ -34,7 +34,7 @@ Only groups with read permission count.
 
 ## Install
 
-Requires Nextcloud 33 or 34 with the Team folders app.
+Requires Nextcloud 33 to 35 with the Team folders app.
 
 ```bash
 cd /path/to/nextcloud/apps   # or your writable apps path (occ config:system:get apps_paths)
@@ -70,8 +70,8 @@ NC_URL=https://cloud.example NC_USER=blocked-user NC_PASS=… NC_ADMIN=admin NC_
   FOLDER=Wissen FILE=test.txt tests/e2e.sh
 # add OO_FILEID=<file id of a document in that folder> to check ONLYOFFICE as well
 
-# throwaway Nextcloud in Docker with that fixture (what CI runs for 33 and 34)
-eval "$(tests/ci-setup.sh 34 | sed 's/^/export /')" && tests/e2e.sh
+# throwaway Nextcloud in Docker with that fixture (what CI runs for 33 to 35)
+eval "$(tests/ci-setup.sh 35 | sed 's/^/export /')" && tests/e2e.sh
 ```
 
 ## License

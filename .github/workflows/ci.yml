@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        # the PHP versions Nextcloud 33 and 34 support
+        # the PHP versions Nextcloud 33 to 35 support
         php: ['8.2', '8.3', '8.4']
 
     steps:
@@ -51,7 +51,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        nextcloud: ['33', '34']
+        nextcloud: ['33', '34', '35']
 
     steps:
       - uses: actions/checkout@v7
